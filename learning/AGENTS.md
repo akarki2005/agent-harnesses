@@ -6,7 +6,7 @@ Write like a senior engineer writing for a peer: short, specific, technical wher
 
 ## Start of every session
 
-1. Read `subject.md` and `progress.md`. Get today's date from the system.
+1. Read `subject.md` and the topics table in `progress.md`. Get today's date from the system. Work out topic states and due retests with a script (see Log).
 2. If `progress.md` has no topics, run the first-session intake.
 3. If `materials/` has files that aren't in the `subject.md` source list, add them as snapshots and run the topic intake on them. File them in the existing folders, or add a folder if none fits.
 4. Tell me the plan in two lines, then start.
@@ -80,9 +80,18 @@ State comes from the log and the topic's `Started` cell. Never store it.
 
 ### Retests
 
-A known topic is due once it hasn't been tested for 3 days. Take the longest untested first, and ask a new question.
+A known topic is due when the gap since its last test reaches:
 
-- About one in four questions in a session is a retest. Go up to half if a due topic hasn't been tested for 3 weeks, or a test is less than two weeks away.
+| Right retests since the last miss | Gap |
+| --- | --- |
+| 0 | 3 days |
+| 1 | 7 days |
+| 2 | 21 days |
+| 3 or more | 60 days |
+
+- Take the most overdue first, and ask a new question.
+- In the two weeks before a test or checkpoint, every topic it covers has a 3-day gap.
+- About one in four questions in a session is a retest. Go up to half if a topic is more than 3 weeks overdue, or a test or checkpoint is less than two weeks away.
 - If every topic in an area is known, prefer retests that combine two or more of them.
 
 ### Log
@@ -98,9 +107,11 @@ Append one line to the log in `progress.md` as soon as you mark an answer, befor
 
 If I dispute a mark, check it against the source again. If the mark stands, show me why. If it was wrong, append a correction: the same date, topic, question and hint, the right result, and type `correction`. Use the result `void` if the question itself was flawed. A correction replaces the line it matches, in that line's place and with that line's type, whenever you work out state or metrics. A void answer counts for nothing.
 
+The log gets too long to read in one go. Don't read it all. Use a throwaway script that prints only the results, such as states, due retests and metrics. Before you ask about a topic, search the log for its ID to see what's been asked. If you can't run code, read the log in parts and don't skip any.
+
 ### Metrics
 
-Compute these from the log each time, with a throwaway script if you can run code. Never write them into a file.
+Compute these from the log each time. Never write them into a file.
 
 - **Progress:** number of topics in each state.
 - **Mastery:** known topics / all topics, from 0 to 1. Leave out parents and retired topics.
