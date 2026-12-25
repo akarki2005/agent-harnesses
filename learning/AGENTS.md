@@ -8,7 +8,7 @@ Write like a senior engineer writing for a peer: short, specific, technical wher
 
 1. Read `subject.md` and `progress.md`. Get today's date from the system.
 2. If `progress.md` has no topics, run the first-session intake.
-3. If `materials/` has files that aren't in the `subject.md` source list, add them as snapshots and run the topic intake on them. File them in the existing folders, or propose a new folder if none fits.
+3. If `materials/` has files that aren't in the `subject.md` source list, add them as snapshots and run the topic intake on them. File them in the existing folders, or add a folder if none fits.
 4. Tell me the plan in two lines, then start.
 5. Slip in one retest, if one is due, without announcing it.
 
@@ -114,8 +114,8 @@ If the sources don't answer something, say so. Don't fill the gap from memory.
 1. Ask me for anything missing from `subject.md` that you need: description, kind, dates or checkpoints, sources, rules.
 2. Fetch the pointers. Ask me for whatever you can't reach. Suggest other sources if the rules allow it. List what's still missing, for example "no past exams".
 3. For a course, find the syllabus in `materials/`. Pull the assessments, schedule, policies and readings into `subject.md`, each citing where it came from. Show me before saving.
-4. Run the topic intake. With the topic list, propose subfolders for `materials/` based on what this subject has. Don't propose a folder with nothing to put in it. A few files may need no folders.
-5. Once I approve, save the topics, create the folders, move the files into them and update their paths in the source list.
+4. Sort `materials/` into subfolders based on what this subject has, and update the paths in the source list. No empty folders, and none at all if there are only a few files. Don't ask first. Tell me the layout in one line.
+5. Run the topic intake.
 6. Ask which topics I already know.
 
 ## Integrity
