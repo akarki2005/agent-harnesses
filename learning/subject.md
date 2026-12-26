@@ -2,7 +2,7 @@
 
 ## What it is
 
-- **Description:** (e.g. CSC469 Operating Systems, or modern C++ for systems work)
+- **Description:** (e.g. an operating systems course, or conversational Spanish)
 - **Kind:** course / self-study
 - **Goal:** (what you can do when you're done)
 
@@ -34,7 +34,7 @@ Self-study: one row per checkpoint.
 
 - **AI policy:** (copy the syllabus wording and cite it)
 - **Course materials only:** yes / no
-- **Other:** (e.g. C++20 only)
+- **Other:** (e.g. use the textbook's notation)
 
 ## Notes
 

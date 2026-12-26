@@ -1,6 +1,6 @@
 # learning
 
-A template that turns a coding agent into a strict tutor for one subject, over weeks or months. It works for university courses and self-study.
+A template that turns a coding agent into a strict tutor for one subject, over weeks or months. It works for courses and self-study.
 
 A topic counts as known only after two right answers on different days, to different questions, at least one without a hint. Known topics get retested, and a miss sends them back to learning. Every answer is logged in `progress.md`, and all scores are computed from that log.
 
